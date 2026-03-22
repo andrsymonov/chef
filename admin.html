@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Админ-панель — Шеф рекомендует</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,700;0,900&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1C1208; --ink-mid:#5A3D22; --ink-soft:#9A7A58;
+  --cream:#F5EFE2; --paper:#FAF6EE; --terra:#C05025; --terra-g:rgba(192,80,37,.1);
+  --olive:#5D7038; --olive-g:rgba(93,112,56,.1);
+  --border:#DDD0B8; --white:#fff;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+body{background:var(--paper);font-family:'Instrument Sans',sans-serif;color:var(--ink);min-height:100vh;}
+
+/* ── LOGIN ── */
+#loginScreen{display:flex;align-items:center;justify-content:center;min-height:100vh;padding:1.5rem;}
+.login-box{background:#fff;border:1.5px solid var(--border);border-radius:24px;padding:2.5rem;max-width:400px;width:100%;text-align:center;box-shadow:0 20px 60px rgba(28,18,8,.1);}
+.login-logo{font-family:'Fraunces',serif;font-size:1.6rem;font-weight:900;color:var(--terra);margin-bottom:.3rem;}
+.login-logo em{color:var(--olive);font-style:italic;}
+.login-sub{font-size:.82rem;color:var(--ink-soft);margin-bottom:2rem;}
+.login-box input{width:100%;padding:.8rem 1rem;border:1.5px solid var(--border);border-radius:12px;font-size:.95rem;font-family:inherit;outline:none;margin-bottom:1rem;transition:border-color .2s;}
+.login-box input:focus{border-color:var(--terra);}
+.login-btn{width:100%;padding:.85rem;background:linear-gradient(135deg,#9A3A18,var(--terra));color:#fff;border:none;border-radius:12px;font-family:inherit;font-size:.95rem;font-weight:700;cursor:pointer;touch-action:manipulation;}
+.login-err{color:var(--terra);font-size:.8rem;margin-top:.5rem;display:none;}
+
+/* ── MAIN ── */
+#mainScreen{display:none;}
+
+/* ── TOP NAV ── */
+.anav{background:linear-gradient(135deg,#1C1208,#3A2010);padding:.8rem 1.5rem;display:flex;align-items:center;justify-content:space-between;}
+.anav-logo{font-family:'Fraunces',serif;font-size:1.1rem;font-weight:900;color:#fff;}
+.anav-logo em{color:rgba(220,130,80,.9);font-style:italic;}
+.anav-right{display:flex;align-items:center;gap:.8rem;}
+.anav-user{font-size:.78rem;color:rgba(255,255,255,.5);}
+.anav-logout{padding:.35rem .8rem;border:1px solid rgba(255,255,255,.2);border-radius:50px;background:transparent;color:rgba(255,255,255,.6);font-size:.72rem;cursor:pointer;font-family:inherit;touch-action:manipulation;}
+
+/* ── STATS BAR ── */
+.stats{max-width:900px;margin:1.5rem auto;padding:0 1.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;}
+.stat-card{background:#fff;border:1.5px solid var(--border);border-radius:16px;padding:1rem 1.2rem;}
+.stat-num{font-family:'Fraunces',serif;font-size:2rem;font-weight:900;color:var(--ink);}
+.stat-lbl{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--ink-soft);}
+
+/* ── TABS ── */
+.tabs{max-width:900px;margin:0 auto;padding:0 1.5rem;display:flex;gap:.5rem;margin-bottom:1.5rem;}
+.tab{padding:.5rem 1.2rem;border-radius:50px;border:1.5px solid var(--border);background:#fff;font-family:inherit;font-size:.82rem;font-weight:700;color:var(--ink-mid);cursor:pointer;transition:all .18s;touch-action:manipulation;}
+.tab.active{background:var(--ink);border-color:var(--ink);color:#fff;}
+
+/* ── PANELS ── */
+.panel{display:none;max-width:900px;margin:0 auto;padding:0 1.5rem 3rem;}
+.panel.active{display:block;}
+
+/* ── RECIPE LIST ── */
+.recipe-list{display:flex;flex-direction:column;gap:.6rem;}
+.recipe-row{background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:.85rem 1.1rem;display:flex;align-items:center;gap:.8rem;cursor:pointer;transition:all .18s;touch-action:manipulation;}
+.recipe-row:hover{border-color:var(--terra);transform:translateY(-1px);}
+.recipe-row-img{width:48px;height:48px;border-radius:8px;background-size:cover;background-position:center;flex-shrink:0;}
+.recipe-row-info{flex:1;min-width:0;}
+.recipe-row-name{font-weight:700;font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.recipe-row-meta{font-size:.72rem;color:var(--ink-soft);margin-top:.15rem;}
+.recipe-row-badge{font-size:.65rem;font-weight:700;padding:.18rem .5rem;border-radius:50px;flex-shrink:0;}
+.badge-chef{background:rgba(192,80,37,.1);color:var(--terra);}
+.badge-type{background:var(--cream);color:var(--ink-mid);}
+.recipe-row-actions{display:flex;gap:.4rem;flex-shrink:0;}
+.btn-edit{padding:.3rem .7rem;border-radius:8px;border:1.5px solid var(--border);background:#fff;font-size:.72rem;font-weight:600;cursor:pointer;font-family:inherit;color:var(--ink-mid);touch-action:manipulation;}
+.btn-edit:hover{border-color:var(--terra);color:var(--terra);}
+.btn-del{padding:.3rem .7rem;border-radius:8px;border:1.5px solid rgba(192,80,37,.2);background:var(--terra-g);font-size:.72rem;font-weight:600;cursor:pointer;font-family:inherit;color:var(--terra);touch-action:manipulation;}
+
+/* ── ADD FORM ── */
+.form-card{background:#fff;border:1.5px solid var(--border);border-radius:20px;padding:1.8rem;}
+.form-title{font-family:'Fraunces',serif;font-size:1.3rem;font-weight:900;margin-bottom:1.5rem;color:var(--ink);}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem;}
+.form-group{display:flex;flex-direction:column;gap:.35rem;}
+.form-group.full{grid-column:1/-1;}
+.form-label{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--ink-soft);}
+.form-input,.form-select,.form-textarea{padding:.72rem .9rem;border:1.5px solid var(--border);border-radius:10px;font-family:inherit;font-size:.88rem;color:var(--ink);outline:none;transition:border-color .2s;background:#fff;}
+.form-input:focus,.form-select:focus,.form-textarea:focus{border-color:var(--terra);box-shadow:0 0 0 3px var(--terra-g);}
+.form-textarea{resize:vertical;min-height:80px;}
+.tag-checkboxes{display:flex;flex-wrap:wrap;gap:.4rem;}
+.tag-cb{display:flex;align-items:center;gap:.3rem;padding:.35rem .7rem;border:1.5px solid var(--border);border-radius:50px;cursor:pointer;font-size:.78rem;font-weight:600;color:var(--ink-mid);transition:all .15s;touch-action:manipulation;}
+.tag-cb input{display:none;}
+.tag-cb.checked{background:var(--olive);border-color:var(--olive);color:#fff;}
+.form-actions{display:flex;gap:.8rem;margin-top:1.5rem;}
+.btn-save{flex:1;padding:.85rem;background:linear-gradient(135deg,#9A3A18,var(--terra));color:#fff;border:none;border-radius:12px;font-family:inherit;font-size:.95rem;font-weight:700;cursor:pointer;touch-action:manipulation;}
+.btn-cancel{padding:.85rem 1.5rem;border:1.5px solid var(--border);border-radius:12px;background:#fff;font-family:inherit;font-size:.88rem;font-weight:600;color:var(--ink-mid);cursor:pointer;touch-action:manipulation;}
+.btn-json{padding:.85rem 1.5rem;border:1.5px solid var(--olive);border-radius:12px;background:var(--olive-g);font-family:inherit;font-size:.88rem;font-weight:600;color:var(--olive);cursor:pointer;touch-action:manipulation;}
+
+/* ── JSON OUTPUT ── */
+.json-out{display:none;margin-top:1.2rem;background:#1C1208;border-radius:14px;padding:1.2rem;}
+.json-out-title{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:rgba(255,255,255,.4);margin-bottom:.6rem;}
+.json-code{color:#98D982;font-family:monospace;font-size:.78rem;line-height:1.6;white-space:pre-wrap;word-break:break-all;max-height:300px;overflow-y:auto;}
+.json-copy{margin-top:.8rem;padding:.5rem 1rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:8px;color:#fff;font-family:inherit;font-size:.78rem;font-weight:600;cursor:pointer;width:100%;touch-action:manipulation;}
+.json-copy:hover{background:rgba(255,255,255,.2);}
+
+/* ── INSTRUCTIONS ── */
+.instr-card{background:#fff;border:1.5px solid var(--border);border-radius:20px;padding:1.8rem;}
+.instr-step{display:grid;grid-template-columns:36px 1fr;gap:.8rem;margin-bottom:1.2rem;}
+.instr-num{width:36px;height:36px;border-radius:50%;background:var(--terra);color:#fff;font-family:'Fraunces',serif;font-weight:700;font-size:1rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.instr-text{padding-top:.5rem;font-size:.88rem;color:var(--ink-mid);line-height:1.6;}
+.instr-text strong{color:var(--ink);display:block;margin-bottom:.2rem;}
+
+/* ── SEARCH in list ── */
+.list-search{width:100%;padding:.7rem 1rem;border:1.5px solid var(--border);border-radius:12px;font-family:inherit;font-size:.88rem;outline:none;margin-bottom:1rem;transition:border-color .2s;}
+.list-search:focus{border-color:var(--terra);}
+.list-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:.8rem;}
+.btn-add-new{padding:.55rem 1.2rem;background:var(--terra);color:#fff;border:none;border-radius:50px;font-family:inherit;font-size:.82rem;font-weight:700;cursor:pointer;touch-action:manipulation;}
+
+/* ── TOAST ── */
+.toast{position:fixed;bottom:2rem;left:50%;transform:translateX(-50%);background:var(--olive);color:#fff;padding:.75rem 1.5rem;border-radius:50px;font-size:.85rem;font-weight:700;z-index:999;display:none;box-shadow:0 8px 24px rgba(0,0,0,.2);}
+.toast.vis{display:block;}
+
+@media(max-width:620px){
+  .stats{grid-template-columns:repeat(3,1fr);gap:.5rem;}
+  .stat-num{font-size:1.4rem;}
+  .form-grid{grid-template-columns:1fr;}
+  .form-group.full{grid-column:1;}
+  .anav{padding:.8rem 1rem;}
+  .tabs,.panel{padding-left:1rem;padding-right:1rem;}
+  .recipe-row-actions{flex-direction:column;}
+}
+</style>
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginScreen">
+  <div class="login-box">
+    <div class="login-logo">Шеф<em>рекомендует</em></div>
+    <div class="login-sub">Панель управления рецептами</div>
+    <input type="text" id="loginUser" placeholder="Логин" autocomplete="username">
+    <input type="password" id="loginPass" placeholder="Пароль" autocomplete="current-password">
+    <button class="login-btn" onclick="doLogin()">Войти</button>
+    <div class="login-err" id="loginErr">Неверный логин или пароль</div>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div id="mainScreen">
+  <div class="anav">
+    <div class="anav-logo">Шеф<em>рекомендует</em> — Админ</div>
+    <div class="anav-right">
+      <span class="anav-user">👩‍🍳 Татьяна</span>
+      <button class="anav-logout" onclick="doLogout()">Выйти</button>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat-card">
+      <div class="stat-num" id="statTotal">0</div>
+      <div class="stat-lbl">Рецептов</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num" id="statChef">0</div>
+      <div class="stat-lbl">От шефа</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num" id="statCuisines">0</div>
+      <div class="stat-lbl">Кухонь</div>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" onclick="switchTab('list', this)">📋 Все рецепты</button>
+    <button class="tab" onclick="switchTab('add', this)">➕ Добавить</button>
+    <button class="tab" onclick="switchTab('instr', this)">📖 Инструкция</button>
+  </div>
+
+  <!-- LIST -->
+  <div class="panel active" id="tab-list">
+    <div class="list-header">
+      <input class="list-search" id="listSearch" placeholder="🔍 Найти рецепт..." oninput="filterList(this.value)">
+    </div>
+    <div class="recipe-list" id="recipeList">
+      <div style="text-align:center;padding:2rem;color:var(--ink-soft)">Загрузка рецептов...</div>
+    </div>
+  </div>
+
+  <!-- ADD FORM -->
+  <div class="panel" id="tab-add">
+    <div class="form-card">
+      <div class="form-title" id="formTitle">➕ Новый рецепт</div>
+      <div class="form-grid">
+        <div class="form-group full">
+          <label class="form-label">Название блюда *</label>
+          <input class="form-input" id="fName" placeholder="Паста карбонара">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Тип блюда *</label>
+          <select class="form-select" id="fType">
+            <option value="hot">🍲 Горячее</option>
+            <option value="soup">🥣 Суп</option>
+            <option value="salad">🥗 Салат</option>
+            <option value="bake">🎂 Выпечка</option>
+            <option value="breakfast">🍳 Завтрак</option>
+            <option value="dessert">🍮 Десерт</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Кухня *</label>
+          <select class="form-select" id="fCuisine">
+            <option value="ukrainian">🇺🇦 Украинская</option>
+            <option value="italian">🇮🇹 Итальянская</option>
+            <option value="french">🇫🇷 Французская</option>
+            <option value="asian">🥢 Азиатская</option>
+            <option value="japanese">🇯🇵 Японская</option>
+            <option value="thai">🇹🇭 Тайская</option>
+            <option value="indian">🇮🇳 Индийская</option>
+            <option value="middle">🥙 Ближний Восток</option>
+            <option value="mexican">🇲🇽 Мексиканская</option>
+            <option value="greek">🇬🇷 Греческая</option>
+            <option value="georgian">🇬🇪 Грузинская</option>
+            <option value="spanish">🇪🇸 Испанская</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Время (минуты) *</label>
+          <input class="form-input" id="fTime" type="number" placeholder="30" min="1">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Сложность</label>
+          <select class="form-select" id="fDifficulty">
+            <option value="easy">Легко</option>
+            <option value="medium" selected>Средне</option>
+            <option value="hard">Сложно</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Калорийность (ккал)</label>
+          <input class="form-input" id="fCalories" type="number" placeholder="450" min="0">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Проверено шефом</label>
+          <select class="form-select" id="fChef">
+            <option value="true">⭐ Да — рецепт шефа</option>
+            <option value="false">Нет</option>
+          </select>
+        </div>
+        <div class="form-group full">
+          <label class="form-label">URL фото (Unsplash и др.)</label>
+          <input class="form-input" id="fImg" placeholder="https://images.unsplash.com/photo-...?w=500&q=70">
+        </div>
+        <div class="form-group full">
+          <label class="form-label">Ингредиенты * (каждый с новой строки)</label>
+          <textarea class="form-textarea" id="fNeeds" rows="6" placeholder="Куриное филе&#10;Яйца&#10;Пармезан&#10;Спагетти&#10;Чёрный перец"></textarea>
+        </div>
+        <div class="form-group full">
+          <label class="form-label">Комментарий шефа</label>
+          <textarea class="form-textarea" id="fComment" rows="3" placeholder="Главный секрет этого блюда..."></textarea>
+        </div>
+        <div class="form-group full">
+          <label class="form-label">Рекомендация по подаче</label>
+          <textarea class="form-textarea" id="fServing" rows="2" placeholder="Подавайте горячим с..."></textarea>
+        </div>
+        <div class="form-group full">
+          <label class="form-label">Диетические теги</label>
+          <div class="tag-checkboxes">
+            <label class="tag-cb" onclick="toggleTag(this)"><input type="checkbox" value="vegetarian"> 🥦 Вегетарианское</label>
+            <label class="tag-cb" onclick="toggleTag(this)"><input type="checkbox" value="vegan"> 🌱 Веганское</label>
+            <label class="tag-cb" onclick="toggleTag(this)"><input type="checkbox" value="pp"> 💪 ПП</label>
+            <label class="tag-cb" onclick="toggleTag(this)"><input type="checkbox" value="gluten_free"> 🌾 Без глютена</label>
+            <label class="tag-cb" onclick="toggleTag(this)"><input type="checkbox" value="keto"> 🥑 Кето</label>
+            <label class="tag-cb" onclick="toggleTag(this)"><input type="checkbox" value="low_carb"> 📉 Низкоуглеводное</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-actions">
+        <button class="btn-cancel" onclick="resetForm()">✕ Сбросить</button>
+        <button class="btn-json" onclick="generateJSON()">{ } Сгенерировать JSON</button>
+        <button class="btn-save" onclick="saveRecipe()">✅ Сохранить</button>
+      </div>
+
+      <div class="json-out" id="jsonOut">
+        <div class="json-out-title">📋 Скопируй и вставь в recipes.json на GitHub</div>
+        <div class="json-code" id="jsonCode"></div>
+        <button class="json-copy" onclick="copyJSON()">📋 Скопировать JSON</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- INSTRUCTIONS -->
+  <div class="panel" id="tab-instr">
+    <div class="instr-card">
+      <div class="form-title">📖 Как добавить рецепт на сайт</div>
+
+      <div class="instr-step">
+        <div class="instr-num">1</div>
+        <div class="instr-text">
+          <strong>Заполни форму во вкладке "Добавить"</strong>
+          Название, тип блюда, кухня, время, ингредиенты (каждый с новой строки), комментарий шефа.
+        </div>
+      </div>
+      <div class="instr-step">
+        <div class="instr-num">2</div>
+        <div class="instr-text">
+          <strong>Нажми "{ } Сгенерировать JSON"</strong>
+          Появится готовый код рецепта. Нажми "Скопировать JSON".
+        </div>
+      </div>
+      <div class="instr-step">
+        <div class="instr-num">3</div>
+        <div class="instr-text">
+          <strong>Открой GitHub → твой репозиторий → файл recipes.json</strong>
+          Нажми карандаш ✏️ для редактирования.
+        </div>
+      </div>
+      <div class="instr-step">
+        <div class="instr-num">4</div>
+        <div class="instr-text">
+          <strong>Найди конец списка (предпоследнюю строку с <code>}</code> перед <code>]</code>)</strong>
+          После неё поставь запятую, с новой строки вставь скопированный JSON.
+        </div>
+      </div>
+      <div class="instr-step">
+        <div class="instr-num">5</div>
+        <div class="instr-text">
+          <strong>Нажми "Commit changes"</strong>
+          Через 1 минуту рецепт появится на сайте автоматически! 🎉
+        </div>
+      </div>
+
+      <div style="background:var(--olive-g);border-left:3px solid var(--olive);border-radius:0 12px 12px 0;padding:.9rem 1.1rem;margin-top:1rem;font-size:.84rem;color:var(--ink-mid);line-height:1.6;">
+        <strong style="color:var(--olive)">💡 Совет по фото:</strong>
+        Используй <strong>unsplash.com</strong> — бесплатные фото. Найди красивое фото блюда, нажми правой кнопкой → "Копировать адрес изображения". Вставь ссылку в поле "URL фото".
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+// ══ AUTH ══
+const ADMIN_USER = 'tatyana';
+const ADMIN_PASS = 'chef2025';
+
+function doLogin(){
+  const u = document.getElementById('loginUser').value.trim();
+  const p = document.getElementById('loginPass').value.trim();
+  if(u===ADMIN_USER && p===ADMIN_PASS){
+    document.getElementById('loginScreen').style.display='none';
+    document.getElementById('mainScreen').style.display='block';
+    loadRecipes();
+  } else {
+    document.getElementById('loginErr').style.display='block';
+    document.getElementById('loginPass').value='';
+  }
+}
+document.getElementById('loginPass').addEventListener('keydown', e=>{ if(e.key==='Enter') doLogin(); });
+document.getElementById('loginUser').addEventListener('keydown', e=>{ if(e.key==='Enter') document.getElementById('loginPass').focus(); });
+
+function doLogout(){
+  document.getElementById('mainScreen').style.display='none';
+  document.getElementById('loginScreen').style.display='flex';
+  document.getElementById('loginUser').value='';
+  document.getElementById('loginPass').value='';
+}
+
+// ══ DATA ══
+let RECIPES = [];
+let editId = null;
+
+async function loadRecipes(){
+  try {
+    const r = await fetch('recipes.json?t='+Date.now());
+    RECIPES = await r.json();
+  } catch(e) {
+    RECIPES = [];
+    showToast('⚠️ recipes.json не найден — добавляйте рецепты и загружайте файл на GitHub');
+  }
+  updateStats();
+  renderList('');
+}
+
+function updateStats(){
+  document.getElementById('statTotal').textContent = RECIPES.length;
+  document.getElementById('statChef').textContent = RECIPES.filter(r=>r.chef).length;
+  const cuisines = new Set(RECIPES.map(r=>r.cuisine));
+  document.getElementById('statCuisines').textContent = cuisines.size;
+}
+
+// ══ LIST ══
+const TYPE_LABELS = {hot:'🍲 Горячее',soup:'🥣 Суп',salad:'🥗 Салат',bake:'🎂 Выпечка',breakfast:'🍳 Завтрак',dessert:'🍮 Десерт'};
+const CUISINE_LABELS = {ukrainian:'🇺🇦 Укр',italian:'🇮🇹 Ит',french:'🇫🇷 Фр',asian:'🥢 Аз',japanese:'🇯🇵 Яп',thai:'🇹🇭 Тай',indian:'🇮🇳 Инд',middle:'🥙 БВ',mexican:'🇲🇽 Мекс',greek:'🇬🇷 Гр',georgian:'🇬🇪 Груз',spanish:'🇪🇸 Исп'};
+
+function renderList(filter){
+  const list = document.getElementById('recipeList');
+  const filtered = RECIPES.filter(r=>!filter||r.name.toLowerCase().includes(filter.toLowerCase()));
+  if(!filtered.length){ list.innerHTML='<div style="text-align:center;padding:2rem;color:var(--ink-soft)">Рецептов не найдено</div>'; return; }
+  list.innerHTML = filtered.map((r,i)=>`
+    <div class="recipe-row">
+      <div class="recipe-row-img" style="background-image:url('${r.img||''}')"></div>
+      <div class="recipe-row-info">
+        <div class="recipe-row-name">${r.name}</div>
+        <div class="recipe-row-meta">⏱ ${r.time} мин · ${CUISINE_LABELS[r.cuisine]||r.cuisine} · ${r.needs?r.needs.length:0} ингр.</div>
+      </div>
+      <span class="recipe-row-badge badge-type">${TYPE_LABELS[r.type]||r.type}</span>
+      ${r.chef?'<span class="recipe-row-badge badge-chef">⭐ Шеф</span>':''}
+      <div class="recipe-row-actions">
+        <button class="btn-edit" onclick="editRecipe(${r.id||i})">✏️</button>
+      </div>
+    </div>`).join('');
+}
+
+function filterList(v){ renderList(v); }
+
+// ══ FORM ══
+function toggleTag(el){
+  el.classList.toggle('checked', el.querySelector('input').checked);
+}
+
+function resetForm(){
+  editId = null;
+  document.getElementById('formTitle').textContent = '➕ Новый рецепт';
+  ['fName','fImg','fComment','fServing'].forEach(id=>document.getElementById(id).value='');
+  document.getElementById('fNeeds').value='';
+  document.getElementById('fType').value='hot';
+  document.getElementById('fCuisine').value='ukrainian';
+  document.getElementById('fChef').value='false';
+  document.getElementById('fTime').value='';
+  document.getElementById('fCalories').value='';
+  document.getElementById('fDifficulty').value='medium';
+  document.querySelectorAll('.tag-cb').forEach(el=>{ el.classList.remove('checked'); el.querySelector('input').checked=false; });
+  document.getElementById('jsonOut').style.display='none';
+}
+
+function editRecipe(id){
+  const r = RECIPES.find(x=>(x.id||0)===id) || RECIPES[id];
+  if(!r) return;
+  editId = id;
+  document.getElementById('formTitle').textContent = '✏️ Редактировать: ' + r.name;
+  document.getElementById('fName').value = r.name||'';
+  document.getElementById('fType').value = r.type||'hot';
+  document.getElementById('fCuisine').value = r.cuisine||'ukrainian';
+  document.getElementById('fTime').value = r.time||'';
+  document.getElementById('fCalories').value = r.calories||'';
+  document.getElementById('fChef').value = r.chef?'true':'false';
+  document.getElementById('fDifficulty').value = r.difficulty||'medium';
+  document.getElementById('fImg').value = r.img||'';
+  document.getElementById('fNeeds').value = (r.needs||[]).join('\n');
+  document.getElementById('fComment').value = r.comment||'';
+  document.getElementById('fServing').value = r.serving||'';
+  // tags
+  document.querySelectorAll('.tag-cb').forEach(el=>{
+    const v = el.querySelector('input').value;
+    const has = (r.dietary_tags||[]).includes(v);
+    el.classList.toggle('checked', has);
+    el.querySelector('input').checked = has;
+  });
+  switchTab('add', document.querySelectorAll('.tab')[1]);
+  document.getElementById('jsonOut').style.display='none';
+  window.scrollTo(0,0);
+}
+
+function getFormData(){
+  const needs = document.getElementById('fNeeds').value.split('\n').map(s=>s.trim()).filter(Boolean);
+  const tags = [...document.querySelectorAll('.tag-cb.checked')].map(el=>el.querySelector('input').value);
+  return {
+    id: editId || (RECIPES.length + 1),
+    name: document.getElementById('fName').value.trim(),
+    type: document.getElementById('fType').value,
+    cuisine: document.getElementById('fCuisine').value,
+    time: parseInt(document.getElementById('fTime').value)||30,
+    calories: parseInt(document.getElementById('fCalories').value)||0,
+    chef: document.getElementById('fChef').value==='true',
+    difficulty: document.getElementById('fDifficulty').value,
+    img: document.getElementById('fImg').value.trim() || 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&q=70',
+    needs: needs,
+    dietary_tags: tags,
+    comment: document.getElementById('fComment').value.trim(),
+    serving: document.getElementById('fServing').value.trim(),
+    description: '',
+  };
+}
+
+function generateJSON(){
+  const data = getFormData();
+  if(!data.name){ showToast('⚠️ Введите название блюда'); return; }
+  if(!data.needs.length){ showToast('⚠️ Добавьте хотя бы один ингредиент'); return; }
+  const json = JSON.stringify(data, null, 2);
+  document.getElementById('jsonCode').textContent = json;
+  document.getElementById('jsonOut').style.display='block';
+  document.getElementById('jsonOut').scrollIntoView({behavior:'smooth'});
+}
+
+function copyJSON(){
+  const txt = document.getElementById('jsonCode').textContent;
+  navigator.clipboard.writeText(txt).then(()=>showToast('✅ JSON скопирован!')).catch(()=>{
+    // fallback
+    const ta = document.createElement('textarea');
+    ta.value = txt; document.body.appendChild(ta);
+    ta.select(); document.execCommand('copy');
+    document.body.removeChild(ta);
+    showToast('✅ JSON скопирован!');
+  });
+}
+
+function saveRecipe(){
+  const data = getFormData();
+  if(!data.name){ showToast('⚠️ Введите название блюда'); return; }
+  if(!data.needs.length){ showToast('⚠️ Добавьте хотя бы один ингредиент'); return; }
+
+  if(editId){
+    const idx = RECIPES.findIndex(r=>(r.id||0)===editId);
+    if(idx>=0) RECIPES[idx] = data;
+  } else {
+    RECIPES.push(data);
+  }
+
+  updateStats();
+  generateJSON();
+  showToast(editId ? '✅ Обновлено! Скопируй JSON → загрузи на GitHub' : '✅ Добавлено! Скопируй JSON → загрузи на GitHub');
+  editId = null;
+  document.getElementById('formTitle').textContent = '➕ Новый рецепт';
+}
+
+// ══ TABS ══
+function switchTab(id, btn){
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('tab-'+id).classList.add('active');
+  if(btn) btn.classList.add('active');
+  if(id==='list') renderList(document.getElementById('listSearch').value);
+}
+
+// ══ TOAST ══
+function showToast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('vis');
+  setTimeout(()=>t.classList.remove('vis'), 3000);
+}
+</script>
+</body>
+</html>

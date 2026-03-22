@@ -1,0 +1,2153 @@
+[
+  {
+    "id": 1,
+    "type": "soup",
+    "cuisine": "ukrainian",
+    "chef": true,
+    "name": "Борщ классический",
+    "img": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=500&q=70",
+    "time": 60,
+    "needs": [
+      "Капуста",
+      "Морковь",
+      "Картофель",
+      "Помидоры",
+      "Лук",
+      "Говядина"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 2,
+    "type": "soup",
+    "cuisine": "ukrainian",
+    "chef": true,
+    "name": "Куриный суп с лапшой",
+    "img": "https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?w=500&q=70",
+    "time": 45,
+    "needs": [
+      "Куриное филе",
+      "Морковь",
+      "Лук",
+      "Картофель",
+      "Спагетти"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 3,
+    "type": "soup",
+    "cuisine": "italian",
+    "chef": true,
+    "name": "Томатный крем-суп",
+    "img": "https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=500&q=70",
+    "time": 35,
+    "needs": [
+      "Помидоры",
+      "Лук",
+      "Чеснок",
+      "Сливки 20%",
+      "Бульон"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 4,
+    "type": "soup",
+    "cuisine": "italian",
+    "chef": false,
+    "name": "Минестроне",
+    "img": "https://images.unsplash.com/photo-1548943487-a2e4e43b4853?w=500&q=70",
+    "time": 50,
+    "needs": [
+      "Кабачок",
+      "Морковь",
+      "Конс. фасоль",
+      "Помидоры",
+      "Пенне",
+      "Лук"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 5,
+    "type": "soup",
+    "cuisine": "french",
+    "chef": true,
+    "name": "Луковый суп",
+    "img": "https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?w=500&q=70",
+    "time": 55,
+    "needs": [
+      "Лук",
+      "Масло сливочное",
+      "Бульон",
+      "Сыр твёрдый",
+      "Хлеб"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 6,
+    "type": "soup",
+    "cuisine": "ukrainian",
+    "chef": false,
+    "name": "Суп с чечевицей",
+    "img": "https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=500&q=70",
+    "time": 40,
+    "needs": [
+      "Чечевица",
+      "Морковь",
+      "Лук",
+      "Чеснок",
+      "Куркума",
+      "Помидоры"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 7,
+    "type": "soup",
+    "cuisine": "japanese",
+    "chef": true,
+    "name": "Мисо суп",
+    "img": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=500&q=70",
+    "time": 15,
+    "needs": [
+      "Мисо паста",
+      "Тофу",
+      "Лук-шалот"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 8,
+    "type": "soup",
+    "cuisine": "thai",
+    "chef": true,
+    "name": "Том Ям",
+    "img": "https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=500&q=70",
+    "time": 30,
+    "needs": [
+      "Тигровые креветки",
+      "Помидоры",
+      "Острый перец",
+      "Лимонный сок",
+      "Рыбный соус"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 9,
+    "type": "soup",
+    "cuisine": "georgian",
+    "chef": true,
+    "name": "Харчо",
+    "img": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=500&q=70",
+    "time": 60,
+    "needs": [
+      "Говядина",
+      "Рис",
+      "Лук",
+      "Чеснок",
+      "Конс. томаты",
+      "Хмели-сунели"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 10,
+    "type": "hot",
+    "cuisine": "italian",
+    "chef": true,
+    "name": "Паста карбонара",
+    "img": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=500&q=70",
+    "time": 20,
+    "needs": [
+      "Спагетти",
+      "Яйца",
+      "Панчетта / бекон",
+      "Пармезан"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 11,
+    "type": "hot",
+    "cuisine": "french",
+    "chef": true,
+    "name": "Курица в сливочном соусе",
+    "img": "https://images.unsplash.com/photo-1598103442097-8b74394b95c2?w=500&q=70",
+    "time": 35,
+    "needs": [
+      "Куриное филе",
+      "Сливки 33%",
+      "Чеснок",
+      "Дижонская горчица",
+      "Масло сливочное"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 12,
+    "type": "hot",
+    "cuisine": "italian",
+    "chef": true,
+    "name": "Ризотто с пармезаном",
+    "img": "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=500&q=70",
+    "time": 35,
+    "needs": [
+      "Рис",
+      "Пармезан",
+      "Лук",
+      "Бульон",
+      "Масло сливочное"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 13,
+    "type": "hot",
+    "cuisine": "italian",
+    "chef": false,
+    "name": "Баклажан по-итальянски",
+    "img": "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?w=500&q=70",
+    "time": 40,
+    "needs": [
+      "Баклажан",
+      "Моцарелла",
+      "Томатная паста",
+      "Чеснок",
+      "Базилик свежий"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 14,
+    "type": "hot",
+    "cuisine": "thai",
+    "chef": true,
+    "name": "Пад Тай",
+    "img": "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=500&q=70",
+    "time": 25,
+    "needs": [
+      "Рисовая лапша",
+      "Яйца",
+      "Креветки",
+      "Соевый соус",
+      "Лимон"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 15,
+    "type": "hot",
+    "cuisine": "indian",
+    "chef": true,
+    "name": "Куриный карри",
+    "img": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=500&q=70",
+    "time": 40,
+    "needs": [
+      "Куриное филе",
+      "Лук",
+      "Помидоры",
+      "Куркума",
+      "Чеснок",
+      "Кокосовое молоко"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 16,
+    "type": "hot",
+    "cuisine": "asian",
+    "chef": false,
+    "name": "Жареный рис с яйцом",
+    "img": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=500&q=70",
+    "time": 15,
+    "needs": [
+      "Рис",
+      "Яйца",
+      "Соевый соус",
+      "Лук",
+      "Морковь"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 17,
+    "type": "hot",
+    "cuisine": "georgian",
+    "chef": true,
+    "name": "Сациви",
+    "img": "https://images.unsplash.com/photo-1598103442097-8b74394b95c2?w=500&q=70",
+    "time": 60,
+    "needs": [
+      "Куриные бёдра",
+      "Орехи грецкие",
+      "Лук",
+      "Чеснок",
+      "Хмели-сунели"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 18,
+    "type": "hot",
+    "cuisine": "middle",
+    "chef": false,
+    "name": "Шаурма домашняя",
+    "img": "https://images.unsplash.com/photo-1561651823-34feb02250e4?w=500&q=70",
+    "time": 30,
+    "needs": [
+      "Куриное филе",
+      "Лаваш",
+      "Помидоры",
+      "Огурцы",
+      "Йогурт греческий"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 19,
+    "type": "hot",
+    "cuisine": "mexican",
+    "chef": false,
+    "name": "Тако с говядиной",
+    "img": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=500&q=70",
+    "time": 25,
+    "needs": [
+      "Говядина",
+      "Тортилья",
+      "Помидоры",
+      "Лук",
+      "Болгарский перец"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 20,
+    "type": "hot",
+    "cuisine": "spanish",
+    "chef": true,
+    "name": "Паэлья с морепродуктами",
+    "img": "https://images.unsplash.com/photo-1515443961218-a51367888e4b?w=500&q=70",
+    "time": 50,
+    "needs": [
+      "Рис",
+      "Креветки",
+      "Мидии",
+      "Болгарский перец",
+      "Помидоры",
+      "Чеснок",
+      "Куркума"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 21,
+    "type": "hot",
+    "cuisine": "japanese",
+    "chef": false,
+    "name": "Рамен с курицей",
+    "img": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500&q=70",
+    "time": 45,
+    "needs": [
+      "Рисовая лапша",
+      "Куриное филе",
+      "Яйца",
+      "Соевый соус",
+      "Мисо паста",
+      "Лук-шалот"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 22,
+    "type": "salad",
+    "cuisine": "greek",
+    "chef": true,
+    "name": "Греческий салат",
+    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=70",
+    "time": 10,
+    "needs": [
+      "Помидоры",
+      "Огурцы",
+      "Маслины",
+      "Болгарский перец",
+      "Фета"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 23,
+    "type": "salad",
+    "cuisine": "french",
+    "chef": true,
+    "name": "Салат Нисуаз",
+    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=70",
+    "time": 20,
+    "needs": [
+      "Тунец в масле",
+      "Яйца",
+      "Помидоры",
+      "Маслины",
+      "Руккола"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 24,
+    "type": "salad",
+    "cuisine": "italian",
+    "chef": true,
+    "name": "Капрезе",
+    "img": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=500&q=70",
+    "time": 5,
+    "needs": [
+      "Помидоры",
+      "Моцарелла",
+      "Базилик свежий",
+      "Оливковое масло"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 25,
+    "type": "salad",
+    "cuisine": "middle",
+    "chef": false,
+    "name": "Табуле",
+    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=70",
+    "time": 15,
+    "needs": [
+      "Булгур",
+      "Помидоры",
+      "Огурцы",
+      "Укроп / петрушка",
+      "Лимонный сок"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 26,
+    "type": "salad",
+    "cuisine": "asian",
+    "chef": false,
+    "name": "Тайский салат с папайей",
+    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=70",
+    "time": 15,
+    "needs": [
+      "Болгарский перец",
+      "Огурцы",
+      "Морковь",
+      "Рыбный соус",
+      "Лимон",
+      "Острый перец"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 27,
+    "type": "breakfast",
+    "cuisine": "ukrainian",
+    "chef": false,
+    "name": "Омлет с овощами",
+    "img": "https://images.unsplash.com/photo-1510693206972-df098062cb71?w=500&q=70",
+    "time": 15,
+    "needs": [
+      "Яйца",
+      "Молоко",
+      "Болгарский перец",
+      "Помидоры"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 28,
+    "type": "breakfast",
+    "cuisine": "ukrainian",
+    "chef": true,
+    "name": "Сырники",
+    "img": "https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=500&q=70",
+    "time": 25,
+    "needs": [
+      "Творог мягкий",
+      "Яйца",
+      "Мука пшеничная",
+      "Сметана"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 29,
+    "type": "breakfast",
+    "cuisine": "french",
+    "chef": true,
+    "name": "Яйца Бенедикт",
+    "img": "https://images.unsplash.com/photo-1608039858788-667850f129e4?w=500&q=70",
+    "time": 20,
+    "needs": [
+      "Яйца",
+      "Масло сливочное",
+      "Хлеб",
+      "Лимонный сок"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 30,
+    "type": "dessert",
+    "cuisine": "italian",
+    "chef": true,
+    "name": "Тирамису",
+    "img": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=500&q=70",
+    "time": 30,
+    "needs": [
+      "Яйца",
+      "Маскарпоне",
+      "Какао"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 31,
+    "type": "dessert",
+    "cuisine": "french",
+    "chef": true,
+    "name": "Панна котта",
+    "img": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500&q=70",
+    "time": 20,
+    "needs": [
+      "Сливки 33%",
+      "Желатин",
+      "Клубника"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 32,
+    "type": "dessert",
+    "cuisine": "ukrainian",
+    "chef": true,
+    "name": "Брауни шоколадные",
+    "img": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500&q=70",
+    "time": 40,
+    "needs": [
+      "Шоколад тёмный",
+      "Яйца",
+      "Масло сливочное",
+      "Мука пшеничная"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 33,
+    "type": "bake",
+    "cuisine": "french",
+    "chef": true,
+    "name": "Киш Лорен",
+    "img": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=500&q=70",
+    "time": 60,
+    "needs": [
+      "Мука пшеничная",
+      "Масло сливочное",
+      "Яйца",
+      "Сливки 33%",
+      "Панчетта / бекон",
+      "Сыр твёрдый"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 34,
+    "type": "bake",
+    "cuisine": "ukrainian",
+    "chef": true,
+    "name": "Шарлотка",
+    "img": "https://images.unsplash.com/photo-1562444099-8b52a35d8c38?w=500&q=70",
+    "time": 50,
+    "needs": [
+      "Яблоко",
+      "Яйца",
+      "Мука пшеничная",
+      "Сода"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 35,
+    "type": "salad",
+    "cuisine": "middle",
+    "chef": false,
+    "name": "Хумус",
+    "img": "https://images.unsplash.com/photo-1579032038791-b5c1cf9f4668?w=500&q=70",
+    "time": 10,
+    "needs": [
+      "Нут",
+      "Чеснок",
+      "Лимонный сок",
+      "Оливковое масло"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 36,
+    "type": "hot",
+    "cuisine": "middle",
+    "chef": false,
+    "name": "Фалафель",
+    "img": "https://images.unsplash.com/photo-1561043433-aaf687c4cf04?w=500&q=70",
+    "time": 30,
+    "needs": [
+      "Нут",
+      "Чеснок",
+      "Лук",
+      "Укроп / петрушка",
+      "Куркума"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 37,
+    "type": "salad",
+    "cuisine": "mexican",
+    "chef": false,
+    "name": "Гуакамоле",
+    "img": "https://images.unsplash.com/photo-1541519227354-08fa5d50c820?w=500&q=70",
+    "time": 10,
+    "needs": [
+      "Авокадо",
+      "Помидоры",
+      "Лук",
+      "Лимон"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 38,
+    "type": "soup",
+    "cuisine": "ukrainian",
+    "chef": true,
+    "name": "Галушки в бульоне",
+    "img": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=500&q=70",
+    "time": 50,
+    "needs": [
+      "Мука пшеничная",
+      "Яйца",
+      "Куриное филе",
+      "Морковь",
+      "Лук"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 39,
+    "type": "hot",
+    "cuisine": "ukrainian",
+    "chef": true,
+    "name": "Вареники с картошкой",
+    "img": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&q=70",
+    "time": 60,
+    "needs": [
+      "Мука пшеничная",
+      "Яйца",
+      "Картофель",
+      "Лук",
+      "Сметана"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 40,
+    "type": "hot",
+    "cuisine": "ukrainian",
+    "chef": false,
+    "name": "Деруны со сметаной",
+    "img": "https://images.unsplash.com/photo-1571047442080-24de4b63a235?w=500&q=70",
+    "time": 30,
+    "needs": [
+      "Картофель",
+      "Яйца",
+      "Мука пшеничная",
+      "Лук",
+      "Сметана"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 41,
+    "type": "hot",
+    "cuisine": "ukrainian",
+    "chef": true,
+    "name": "Голубцы классические",
+    "img": "https://images.unsplash.com/photo-1574484284002-952d92456975?w=500&q=70",
+    "time": 90,
+    "needs": [
+      "Капуста",
+      "Рис",
+      "Говядина",
+      "Лук",
+      "Морковь",
+      "Томатная паста"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 42,
+    "type": "hot",
+    "cuisine": "ukrainian",
+    "chef": false,
+    "name": "Котлеты домашние",
+    "img": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=500&q=70",
+    "time": 40,
+    "needs": [
+      "Говядина",
+      "Яйца",
+      "Лук",
+      "Хлеб",
+      "Чеснок"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 43,
+    "type": "breakfast",
+    "cuisine": "ukrainian",
+    "chef": false,
+    "name": "Яичница с салом",
+    "img": "https://images.unsplash.com/photo-1510693206972-df098062cb71?w=500&q=70",
+    "time": 10,
+    "needs": [
+      "Яйца",
+      "Лук"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 44,
+    "type": "dessert",
+    "cuisine": "ukrainian",
+    "chef": true,
+    "name": "Вареники с вишней",
+    "img": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=500&q=70",
+    "time": 50,
+    "needs": [
+      "Мука пшеничная",
+      "Яйца",
+      "Вишня / черешня",
+      "Сахар",
+      "Сметана"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 45,
+    "type": "bake",
+    "cuisine": "ukrainian",
+    "chef": true,
+    "name": "Пампушки с чесноком",
+    "img": "https://images.unsplash.com/photo-1586444248902-2f64eddc13df?w=500&q=70",
+    "time": 90,
+    "needs": [
+      "Мука пшеничная",
+      "Дрожжи сухие",
+      "Молоко",
+      "Чеснок",
+      "Масло сливочное"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 46,
+    "type": "hot",
+    "cuisine": "italian",
+    "chef": true,
+    "name": "Паста болоньезе",
+    "img": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=500&q=70",
+    "time": 60,
+    "needs": [
+      "Спагетти",
+      "Говядина",
+      "Помидоры",
+      "Лук",
+      "Морковь",
+      "Чеснок"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 47,
+    "type": "hot",
+    "cuisine": "italian",
+    "chef": false,
+    "name": "Паста аматричана",
+    "img": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=500&q=70",
+    "time": 30,
+    "needs": [
+      "Спагетти",
+      "Панчетта / бекон",
+      "Помидоры",
+      "Пармезан"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 48,
+    "type": "hot",
+    "cuisine": "italian",
+    "chef": true,
+    "name": "Пицца маргарита",
+    "img": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=500&q=70",
+    "time": 45,
+    "needs": [
+      "Мука пшеничная",
+      "Дрожжи сухие",
+      "Помидоры",
+      "Моцарелла",
+      "Базилик свежий"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 49,
+    "type": "hot",
+    "cuisine": "italian",
+    "chef": false,
+    "name": "Лазанья мясная",
+    "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=500&q=70",
+    "time": 90,
+    "needs": [
+      "Лазанья (листы)",
+      "Говядина",
+      "Помидоры",
+      "Молоко",
+      "Мука пшеничная",
+      "Пармезан"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 50,
+    "type": "soup",
+    "cuisine": "italian",
+    "chef": false,
+    "name": "Риболлита",
+    "img": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=500&q=70",
+    "time": 50,
+    "needs": [
+      "Фасоль белая",
+      "Капуста",
+      "Морковь",
+      "Лук",
+      "Чеснок",
+      "Хлеб"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 51,
+    "type": "hot",
+    "cuisine": "italian",
+    "chef": true,
+    "name": "Оссобуко",
+    "img": "https://images.unsplash.com/photo-1544025162-d76538485696?w=500&q=70",
+    "time": 120,
+    "needs": [
+      "Говядина",
+      "Помидоры",
+      "Морковь",
+      "Лук",
+      "Чеснок",
+      "Лимон"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 52,
+    "type": "dessert",
+    "cuisine": "italian",
+    "chef": false,
+    "name": "Каннолі",
+    "img": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=500&q=70",
+    "time": 60,
+    "needs": [
+      "Мука пшеничная",
+      "Творог мягкий",
+      "Сахар",
+      "Яйца",
+      "Шоколад тёмный"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 53,
+    "type": "breakfast",
+    "cuisine": "italian",
+    "chef": false,
+    "name": "Брускетта с томатами",
+    "img": "https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=500&q=70",
+    "time": 10,
+    "needs": [
+      "Хлеб",
+      "Помидоры",
+      "Чеснок",
+      "Базилик свежий",
+      "Оливковое масло"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 54,
+    "type": "soup",
+    "cuisine": "french",
+    "chef": true,
+    "name": "Суп вишисуаз",
+    "img": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=500&q=70",
+    "time": 40,
+    "needs": [
+      "Картофель",
+      "Лук-порей",
+      "Лук",
+      "Сливки 33%",
+      "Бульон"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 55,
+    "type": "hot",
+    "cuisine": "french",
+    "chef": true,
+    "name": "Утиное конфи",
+    "img": "https://images.unsplash.com/photo-1544025162-d76538485696?w=500&q=70",
+    "time": 180,
+    "needs": [
+      "Утиные ножки",
+      "Чеснок",
+      "Тимьян",
+      "Лавровый лист"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 56,
+    "type": "hot",
+    "cuisine": "french",
+    "chef": false,
+    "name": "Рататуй",
+    "img": "https://images.unsplash.com/photo-1572453800999-e8d2d1589b7c?w=500&q=70",
+    "time": 60,
+    "needs": [
+      "Баклажан",
+      "Кабачок",
+      "Болгарский перец",
+      "Помидоры",
+      "Чеснок",
+      "Оливковое масло"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 57,
+    "type": "bake",
+    "cuisine": "french",
+    "chef": true,
+    "name": "Круассаны",
+    "img": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=500&q=70",
+    "time": 180,
+    "needs": [
+      "Мука пшеничная",
+      "Масло сливочное",
+      "Молоко",
+      "Дрожжи сухие",
+      "Яйца"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 58,
+    "type": "dessert",
+    "cuisine": "french",
+    "chef": true,
+    "name": "Крем-брюле",
+    "img": "https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=500&q=70",
+    "time": 60,
+    "needs": [
+      "Сливки 33%",
+      "Яйца",
+      "Сахар",
+      "Ваниль"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 59,
+    "type": "dessert",
+    "cuisine": "french",
+    "chef": false,
+    "name": "Мадлен",
+    "img": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=500&q=70",
+    "time": 30,
+    "needs": [
+      "Мука пшеничная",
+      "Масло сливочное",
+      "Яйца",
+      "Сахар",
+      "Лимон"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 60,
+    "type": "bake",
+    "cuisine": "french",
+    "chef": false,
+    "name": "Тарт татен",
+    "img": "https://images.unsplash.com/photo-1562444099-8b52a35d8c38?w=500&q=70",
+    "time": 60,
+    "needs": [
+      "Яблоко",
+      "Мука пшеничная",
+      "Масло сливочное",
+      "Сахар",
+      "Яйца"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 61,
+    "type": "hot",
+    "cuisine": "japanese",
+    "chef": false,
+    "name": "Суши-роллы",
+    "img": "https://images.unsplash.com/photo-1617196034183-421b4040ed20?w=500&q=70",
+    "time": 60,
+    "needs": [
+      "Рис",
+      "Нори",
+      "Огурцы",
+      "Авокадо",
+      "Рыба (лосось / тунец)",
+      "Уксус"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 62,
+    "type": "hot",
+    "cuisine": "japanese",
+    "chef": true,
+    "name": "Темпура овощная",
+    "img": "https://images.unsplash.com/photo-1519984388953-d2406bc725e1?w=500&q=70",
+    "time": 25,
+    "needs": [
+      "Болгарский перец",
+      "Кабачок",
+      "Брокколи",
+      "Мука пшеничная",
+      "Яйца"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 63,
+    "type": "hot",
+    "cuisine": "japanese",
+    "chef": false,
+    "name": "Якитори",
+    "img": "https://images.unsplash.com/photo-1553621042-f6e147245754?w=500&q=70",
+    "time": 30,
+    "needs": [
+      "Куриное филе",
+      "Соевый соус",
+      "Чеснок",
+      "Имбирь"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 64,
+    "type": "hot",
+    "cuisine": "japanese",
+    "chef": false,
+    "name": "Онигири",
+    "img": "https://images.unsplash.com/photo-1617196034183-421b4040ed20?w=500&q=70",
+    "time": 20,
+    "needs": [
+      "Рис",
+      "Нори",
+      "Соевый соус"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 65,
+    "type": "dessert",
+    "cuisine": "japanese",
+    "chef": false,
+    "name": "Моти",
+    "img": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=70",
+    "time": 30,
+    "needs": [
+      "Рисовая мука",
+      "Сахар",
+      "Мороженое"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 66,
+    "type": "soup",
+    "cuisine": "thai",
+    "chef": false,
+    "name": "Суп кокосовый с курицей",
+    "img": "https://images.unsplash.com/photo-1604152135912-04a022e23696?w=500&q=70",
+    "time": 30,
+    "needs": [
+      "Куриное филе",
+      "Кокосовое молоко",
+      "Имбирь",
+      "Лимон",
+      "Острый перец"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 67,
+    "type": "hot",
+    "cuisine": "thai",
+    "chef": true,
+    "name": "Карри зелёное",
+    "img": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=500&q=70",
+    "time": 35,
+    "needs": [
+      "Куриное филе",
+      "Кокосовое молоко",
+      "Болгарский перец",
+      "Баклажан",
+      "Имбирь"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 68,
+    "type": "hot",
+    "cuisine": "thai",
+    "chef": false,
+    "name": "Жареная лапша со свининой",
+    "img": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500&q=70",
+    "time": 20,
+    "needs": [
+      "Рисовая лапша",
+      "Свинина",
+      "Яйца",
+      "Соевый соус",
+      "Чеснок"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 69,
+    "type": "hot",
+    "cuisine": "indian",
+    "chef": true,
+    "name": "Палак панир",
+    "img": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=500&q=70",
+    "time": 40,
+    "needs": [
+      "Шпинат",
+      "Творог мягкий",
+      "Лук",
+      "Чеснок",
+      "Имбирь",
+      "Куркума"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 70,
+    "type": "hot",
+    "cuisine": "indian",
+    "chef": false,
+    "name": "Дал масала",
+    "img": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500&q=70",
+    "time": 40,
+    "needs": [
+      "Чечевица",
+      "Лук",
+      "Помидоры",
+      "Чеснок",
+      "Куркума",
+      "Кокосовое молоко"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 71,
+    "type": "bake",
+    "cuisine": "indian",
+    "chef": false,
+    "name": "Чапати",
+    "img": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500&q=70",
+    "time": 20,
+    "needs": [
+      "Мука пшеничная",
+      "Растительное масло",
+      "Соль"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 72,
+    "type": "hot",
+    "cuisine": "indian",
+    "chef": true,
+    "name": "Баттер чикен",
+    "img": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500&q=70",
+    "time": 50,
+    "needs": [
+      "Куриное филе",
+      "Помидоры",
+      "Сливки 33%",
+      "Лук",
+      "Чеснок",
+      "Имбирь",
+      "Куркума"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 73,
+    "type": "dessert",
+    "cuisine": "indian",
+    "chef": false,
+    "name": "Гулаб джамун",
+    "img": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=70",
+    "time": 40,
+    "needs": [
+      "Молоко",
+      "Мука пшеничная",
+      "Сахар",
+      "Масло сливочное"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 74,
+    "type": "hot",
+    "cuisine": "spanish",
+    "chef": true,
+    "name": "Гаспачо",
+    "img": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=500&q=70",
+    "time": 15,
+    "needs": [
+      "Помидоры",
+      "Болгарский перец",
+      "Огурцы",
+      "Чеснок",
+      "Оливковое масло"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 75,
+    "type": "hot",
+    "cuisine": "spanish",
+    "chef": false,
+    "name": "Тортилья испанская",
+    "img": "https://images.unsplash.com/photo-1510693206972-df098062cb71?w=500&q=70",
+    "time": 30,
+    "needs": [
+      "Картофель",
+      "Яйца",
+      "Лук",
+      "Оливковое масло"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 76,
+    "type": "hot",
+    "cuisine": "spanish",
+    "chef": true,
+    "name": "Чорисо с нутом",
+    "img": "https://images.unsplash.com/photo-1544025162-d76538485696?w=500&q=70",
+    "time": 40,
+    "needs": [
+      "Нут",
+      "Колбаса чорисо",
+      "Помидоры",
+      "Лук",
+      "Чеснок",
+      "Паприка"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 77,
+    "type": "salad",
+    "cuisine": "spanish",
+    "chef": false,
+    "name": "Эскаливада",
+    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=70",
+    "time": 45,
+    "needs": [
+      "Баклажан",
+      "Болгарский перец",
+      "Лук",
+      "Оливковое масло",
+      "Чеснок"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 78,
+    "type": "hot",
+    "cuisine": "greek",
+    "chef": true,
+    "name": "Мусака",
+    "img": "https://images.unsplash.com/photo-1574484284002-952d92456975?w=500&q=70",
+    "time": 90,
+    "needs": [
+      "Баклажан",
+      "Говядина",
+      "Картофель",
+      "Помидоры",
+      "Молоко",
+      "Мука пшеничная"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 79,
+    "type": "hot",
+    "cuisine": "greek",
+    "chef": false,
+    "name": "Сувлаки",
+    "img": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=500&q=70",
+    "time": 25,
+    "needs": [
+      "Куриное филе",
+      "Лимон",
+      "Чеснок",
+      "Оливковое масло",
+      "Орегано"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 80,
+    "type": "salad",
+    "cuisine": "greek",
+    "chef": false,
+    "name": "Дзадзики",
+    "img": "https://images.unsplash.com/photo-1579032038791-b5c1cf9f4668?w=500&q=70",
+    "time": 10,
+    "needs": [
+      "Огурцы",
+      "Сметана",
+      "Чеснок",
+      "Укроп / петрушка"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 81,
+    "type": "bake",
+    "cuisine": "greek",
+    "chef": true,
+    "name": "Спанакопита",
+    "img": "https://images.unsplash.com/photo-1586444248902-2f64eddc13df?w=500&q=70",
+    "time": 60,
+    "needs": [
+      "Шпинат",
+      "Фета",
+      "Яйца",
+      "Слоёное тесто",
+      "Лук"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 82,
+    "type": "hot",
+    "cuisine": "georgian",
+    "chef": true,
+    "name": "Хачапури по-аджарски",
+    "img": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&q=70",
+    "time": 60,
+    "needs": [
+      "Мука пшеничная",
+      "Дрожжи сухие",
+      "Сулугуни / моцарелла",
+      "Яйца",
+      "Масло сливочное"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 83,
+    "type": "hot",
+    "cuisine": "georgian",
+    "chef": true,
+    "name": "Чахохбили",
+    "img": "https://images.unsplash.com/photo-1574484284002-952d92456975?w=500&q=70",
+    "time": 50,
+    "needs": [
+      "Куриное филе",
+      "Помидоры",
+      "Лук",
+      "Чеснок",
+      "Хмели-сунели"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 84,
+    "type": "hot",
+    "cuisine": "georgian",
+    "chef": false,
+    "name": "Мцвади",
+    "img": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=500&q=70",
+    "time": 30,
+    "needs": [
+      "Свинина",
+      "Лук",
+      "Лимон",
+      "Хмели-сунели"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 85,
+    "type": "soup",
+    "cuisine": "georgian",
+    "chef": false,
+    "name": "Суп чашушули",
+    "img": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=500&q=70",
+    "time": 60,
+    "needs": [
+      "Говядина",
+      "Помидоры",
+      "Лук",
+      "Чеснок",
+      "Хмели-сунели",
+      "Острый перец"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 86,
+    "type": "salad",
+    "cuisine": "middle",
+    "chef": false,
+    "name": "Фатуш",
+    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=70",
+    "time": 15,
+    "needs": [
+      "Помидоры",
+      "Огурцы",
+      "Редис",
+      "Лимон",
+      "Оливковое масло",
+      "Хлеб"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 87,
+    "type": "hot",
+    "cuisine": "middle",
+    "chef": true,
+    "name": "Шакшука",
+    "img": "https://images.unsplash.com/photo-1510693206972-df098062cb71?w=500&q=70",
+    "time": 25,
+    "needs": [
+      "Яйца",
+      "Помидоры",
+      "Болгарский перец",
+      "Лук",
+      "Чеснок",
+      "Паприка"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 88,
+    "type": "hot",
+    "cuisine": "middle",
+    "chef": false,
+    "name": "Кебаб",
+    "img": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=500&q=70",
+    "time": 30,
+    "needs": [
+      "Говядина",
+      "Лук",
+      "Чеснок",
+      "Паприка",
+      "Куркума"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 89,
+    "type": "salad",
+    "cuisine": "middle",
+    "chef": false,
+    "name": "Мутаббаль",
+    "img": "https://images.unsplash.com/photo-1579032038791-b5c1cf9f4668?w=500&q=70",
+    "time": 40,
+    "needs": [
+      "Баклажан",
+      "Чеснок",
+      "Лимонный сок",
+      "Оливковое масло"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 90,
+    "type": "hot",
+    "cuisine": "mexican",
+    "chef": false,
+    "name": "Буррито",
+    "img": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=500&q=70",
+    "time": 25,
+    "needs": [
+      "Тортилья",
+      "Куриное филе",
+      "Рис",
+      "Фасоль",
+      "Болгарский перец"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 91,
+    "type": "soup",
+    "cuisine": "mexican",
+    "chef": false,
+    "name": "Суп тортилья",
+    "img": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=500&q=70",
+    "time": 35,
+    "needs": [
+      "Куриное филе",
+      "Помидоры",
+      "Кукуруза",
+      "Фасоль",
+      "Острый перец",
+      "Лимон"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 92,
+    "type": "hot",
+    "cuisine": "mexican",
+    "chef": true,
+    "name": "Энчиладас",
+    "img": "https://images.unsplash.com/photo-1574484284002-952d92456975?w=500&q=70",
+    "time": 45,
+    "needs": [
+      "Тортилья",
+      "Куриное филе",
+      "Помидоры",
+      "Сыр твёрдый",
+      "Лук",
+      "Чеснок"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 93,
+    "type": "salad",
+    "cuisine": "mexican",
+    "chef": false,
+    "name": "Сальса",
+    "img": "https://images.unsplash.com/photo-1541519227354-08fa5d50c820?w=500&q=70",
+    "time": 10,
+    "needs": [
+      "Помидоры",
+      "Лук",
+      "Кинза",
+      "Лимон",
+      "Острый перец"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 94,
+    "type": "hot",
+    "cuisine": "asian",
+    "chef": false,
+    "name": "Кунг Пао",
+    "img": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500&q=70",
+    "time": 25,
+    "needs": [
+      "Куриное филе",
+      "Арахис",
+      "Болгарский перец",
+      "Соевый соус",
+      "Имбирь",
+      "Чеснок"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 95,
+    "type": "hot",
+    "cuisine": "asian",
+    "chef": true,
+    "name": "Утка по-пекински",
+    "img": "https://images.unsplash.com/photo-1544025162-d76538485696?w=500&q=70",
+    "time": 180,
+    "needs": [
+      "Утиные ножки",
+      "Мёд",
+      "Соевый соус",
+      "Имбирь",
+      "Чеснок"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 96,
+    "type": "hot",
+    "cuisine": "asian",
+    "chef": false,
+    "name": "Димсам паровые",
+    "img": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=500&q=70",
+    "time": 40,
+    "needs": [
+      "Мука пшеничная",
+      "Свинина",
+      "Капуста",
+      "Имбирь",
+      "Соевый соус"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 97,
+    "type": "hot",
+    "cuisine": "asian",
+    "chef": false,
+    "name": "Говядина с брокколи",
+    "img": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500&q=70",
+    "time": 20,
+    "needs": [
+      "Говядина",
+      "Брокколи",
+      "Соевый соус",
+      "Чеснок",
+      "Имбирь"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 98,
+    "type": "breakfast",
+    "cuisine": "french",
+    "chef": false,
+    "name": "Французский тост",
+    "img": "https://images.unsplash.com/photo-1484723091739-30990106e8ff?w=500&q=70",
+    "time": 15,
+    "needs": [
+      "Хлеб",
+      "Яйца",
+      "Молоко",
+      "Масло сливочное",
+      "Сахар"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 99,
+    "type": "breakfast",
+    "cuisine": "italian",
+    "chef": false,
+    "name": "Панкейки",
+    "img": "https://images.unsplash.com/photo-1554520735-0a6b8b6ce8b7?w=500&q=70",
+    "time": 20,
+    "needs": [
+      "Мука пшеничная",
+      "Яйца",
+      "Молоко",
+      "Масло сливочное",
+      "Сода"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 100,
+    "type": "breakfast",
+    "cuisine": "middle",
+    "chef": false,
+    "name": "Авокадо тост",
+    "img": "https://images.unsplash.com/photo-1603046891744-1f7384eb5bda?w=500&q=70",
+    "time": 10,
+    "needs": [
+      "Хлеб",
+      "Авокадо",
+      "Яйца",
+      "Лимон"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 101,
+    "type": "breakfast",
+    "cuisine": "greek",
+    "chef": false,
+    "name": "Йогурт с гранолой",
+    "img": "https://images.unsplash.com/photo-1484723091739-30990106e8ff?w=500&q=70",
+    "time": 5,
+    "needs": [
+      "Йогурт греческий",
+      "Мёд",
+      "Клубника"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 102,
+    "type": "breakfast",
+    "cuisine": "ukrainian",
+    "chef": false,
+    "name": "Каша овсяная",
+    "img": "https://images.unsplash.com/photo-1484723091739-30990106e8ff?w=500&q=70",
+    "time": 15,
+    "needs": [
+      "Овсяные хлопья",
+      "Молоко",
+      "Мёд",
+      "Клубника"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 103,
+    "type": "dessert",
+    "cuisine": "french",
+    "chef": false,
+    "name": "Шоколадный мусс",
+    "img": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500&q=70",
+    "time": 20,
+    "needs": [
+      "Шоколад тёмный",
+      "Яйца",
+      "Сливки 33%",
+      "Сахар"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 104,
+    "type": "dessert",
+    "cuisine": "italian",
+    "chef": false,
+    "name": "Сорбет лимонный",
+    "img": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500&q=70",
+    "time": 20,
+    "needs": [
+      "Лимон",
+      "Сахар",
+      "Вода"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 105,
+    "type": "dessert",
+    "cuisine": "french",
+    "chef": true,
+    "name": "Эклеры",
+    "img": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=70",
+    "time": 60,
+    "needs": [
+      "Мука пшеничная",
+      "Масло сливочное",
+      "Яйца",
+      "Молоко",
+      "Шоколад тёмный",
+      "Сливки 33%"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 106,
+    "type": "dessert",
+    "cuisine": "ukrainian",
+    "chef": false,
+    "name": "Медовик",
+    "img": "https://images.unsplash.com/photo-1562444099-8b52a35d8c38?w=500&q=70",
+    "time": 120,
+    "needs": [
+      "Мука пшеничная",
+      "Мёд",
+      "Яйца",
+      "Масло сливочное",
+      "Сметана",
+      "Сахар"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 107,
+    "type": "dessert",
+    "cuisine": "middle",
+    "chef": false,
+    "name": "Пахлава",
+    "img": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=70",
+    "time": 60,
+    "needs": [
+      "Слоёное тесто",
+      "Орехи грецкие",
+      "Мёд",
+      "Масло сливочное",
+      "Сахар"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  },
+  {
+    "id": 108,
+    "type": "dessert",
+    "cuisine": "spanish",
+    "chef": false,
+    "name": "Чуррос",
+    "img": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500&q=70",
+    "time": 30,
+    "needs": [
+      "Мука пшеничная",
+      "Яйца",
+      "Масло сливочное",
+      "Сахар",
+      "Шоколад тёмный"
+    ],
+    "dietary_tags": [],
+    "difficulty": "medium",
+    "calories": 0,
+    "description": ""
+  }
+]
